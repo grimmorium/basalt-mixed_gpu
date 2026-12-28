@@ -1,0 +1,1 @@
+bin\basalt.exe serve --config basalt_config_Qwen4-35B-A3B-NVFP4.json

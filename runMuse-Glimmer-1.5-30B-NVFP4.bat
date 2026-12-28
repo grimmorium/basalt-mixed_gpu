@@ -1,0 +1,1 @@
+bin\basalt.exe serve --config basalt_config_Muse-Glimmer-1.5-30B-NVFP4.json

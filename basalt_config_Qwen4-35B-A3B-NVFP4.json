@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "models": [
+    {
+      "model": "E:/LLM/Qwen/Qwen4-35B-A3B-NVFP4.basalt",
+      "alias": "qwen4",
+      "gpu": "0,1",
+	  "gpu-mode": "peer", 
+      "kv": "int8",
+      "max-context": 120000,
+	  "vision": "dynamic"
+    }
+  ],
+  "server": {
+    "port": 8080
+  }
+}

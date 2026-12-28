@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "models": [
+    {
+      "model": "E:/LLM/Qwen/Qwen3.8-FN-GSQ-RCO-Coder.basalt",
+      "alias": "Qwen3.8_Coder",
+      "gpu": 0,
+      "kv": "int8",
+      "max-context": 150000,
+	  "expert-cache": "auto",
+	  "prefill": "auto",
+	  "resident-experts": true
+    }
+  ],
+  "server": {
+    "port": 8080
+  }
+}
+
